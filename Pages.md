@@ -1,7 +1,7 @@
 One page site for your project. Version 0.1
 
     pages
-    └── docs
+    └── docs - folder for documentation
         ├── icon.png - project icon
         ├── index.html - main site page
         └── site - folder for site resources
