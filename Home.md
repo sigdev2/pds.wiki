@@ -32,7 +32,7 @@ Locale format is *[language_TERRITORY]*, like *en_EN*, *ru_RU*, etc...
 * [issues](./Issues)
 * [licenses](./Licenses)
 * [opensource](./OpenSource)
-* pages
+* [pages](./Pages)
 * setup
 * tests
 * version
