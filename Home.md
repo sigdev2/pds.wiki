@@ -30,7 +30,7 @@ Locale format is *[language_TERRITORY]*, like *en_EN*, *ru_RU*, etc...
 * [cpptools](./CppTools)
 * [doxygen](./Doxygen)
 * [issues](./Issues)
-* licenses
+* [licenses](./Licenses)
 * opensource 
 * pages
 * setup
