@@ -1,6 +1,6 @@
-License files. Version 0.1
+Licenses files. Version 0.1
 
-    license
+    licenses
     ├── LICENSE - main license file
     └── @LICENSE.<license_tag> - concrete license parsed from tags
 
