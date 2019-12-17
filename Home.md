@@ -18,7 +18,9 @@ Macroses - strings to be replaced with specific values. Existing macros:
 * %%=LINK_TO_LICENSE%% - list of current files with license parsed from tags
 * %%=EMAIL%% - email parsed from tags
 
-Version - used semantic version number, defined by regular expression *^\d+[-\._]\d+[-\._]\d+([-\._](a|alpha|b|beta|rc|r|d|debug|release|t|test)([-\._]\d+)?)?$*
+Version - used semantic version number, defined by next regular expression:
+
+    *^\d+[-\._]\d+[-\._]\d+([-\._](a|alpha|b|beta|rc|r|d|debug|release|t|test)([-\._]\d+)?)?$*
 
 ## Table of contents
 
