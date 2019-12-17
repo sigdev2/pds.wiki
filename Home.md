@@ -20,7 +20,9 @@ Macroses - strings to be replaced with specific values. Existing macros:
 
 Version - used semantic version number, defined by next regular expression:
 
-    *^\d+[-\._]\d+[-\._]\d+([-\._](a|alpha|b|beta|rc|r|d|debug|release|t|test)([-\._]\d+)?)?$*
+    ^\d+[-\._]\d+[-\._]\d+([-\._](a|alpha|b|beta|rc|r|d|debug|release|t|test)([-\._]\d+)?)?$
+
+Locale format is *[language_TERRITORY]*, like *en_EN*, *ru_RU*, etc...
 
 ## Table of contents
 
