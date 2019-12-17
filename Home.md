@@ -24,7 +24,7 @@ Version - used semantic version number, defined by next regular expression:
 
 Locale - locale with format is *[language_TERRITORY]*, like *en_EN*, *ru_RU*, etc...
 
-## Table of contents
+## Templates
 
 * [base](./Base)
 * [cpptools](./CppTools)
