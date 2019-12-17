@@ -31,7 +31,7 @@ Locale format is *[language_TERRITORY]*, like *en_EN*, *ru_RU*, etc...
 * [doxygen](./Doxygen)
 * [issues](./Issues)
 * [licenses](./Licenses)
-* opensource 
+* [opensource](./OpenSource)
 * pages
 * setup
 * tests
