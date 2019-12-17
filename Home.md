@@ -9,7 +9,7 @@ Tags - this is the suffix of the folder or file, that is separated by dots. A fi
 * [base](./Base)
 * [cpptools](./CppTools)
 * [doxygen](./Doxygen)
-* issues
+* [issues](./Issues)
 * licenses
 * opensource 
 * pages
