@@ -1,9 +1,14 @@
-Example to use %%=TAGS%% and %%=MODULES%% macroses. Recursive prosys callback using arguments that were called to generate this template. Version 0.1
+Example to use makroses in file and folders names. Template for correct build python package for PyPi. The result package  will be assembled in the folder build/pypackage/package. You need add your functions and classes to %%=PROJ_NAME%%.py, export them in __init__.py, edit console args and call your code in __main__.py. Also you need to add classifiers in setup.py, in particular the license classifiers. Don't remove build/pypackage/package folder content, in Makefile is changing only %%=PROJ_NAME%% folder. Version 0.1
 
-    prosys
+    pypackage
     ├── build - folder for build scripts and stuff
-    │   └── @prosys.win32- folder with tag win32 for build prosys scripts
-    │       └── Makefile - make file with prosys target
-    └── tools - folder for tools
-        └── @prosys.win32 - prosys tool folder with tag win32
-            └── prosys.exe - prosys tool
+    │   └── pypackage - pypackage script and results
+    │       ├── Makefile - make file with pypackage target
+    │       └── package - folder for builded package
+    │           ├── MANIFEST.in - manifest of python package for setup.py
+    │           ├── %%=PROJ_NAME%% - named folder source code of package
+    │           └── setup.py - PyPi setup script
+    └── src - source code of program
+        ├── %%=PROJ_NAME%%.py - main file with code of program, only function and classes declarations to export
+        ├── __init__.py - file with package description and exports list
+        └── __main__.py - python entry point for a console application with declaration of command line arguments and calls main code
