@@ -39,6 +39,7 @@
 * [opensource](./OpenSource)
 * [pages](./Pages)
 * [prosys](./Prosys)
+* [pypackage](./Pypackage)
 * [setup](./Setup)
 * [tests](./Tests)
 * [version](./Version)
