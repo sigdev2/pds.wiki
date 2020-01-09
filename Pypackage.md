@@ -2,7 +2,7 @@ Example to use makroses in file and folders names. Template for correct build py
 
     pypackage
     ├── build - folder for build scripts and stuff
-    │   └── pypackage - pypackage script and results
+    │   └── pypackage - pypackage build script and results folder
     │       ├── Makefile - make file with pypackage target
     │       └── package - folder for builded package
     │           ├── MANIFEST.in - manifest of python package for setup.py
