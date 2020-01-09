@@ -2,7 +2,7 @@ Example to use %%=TAGS%% and %%=MODULES%% macroses. Recursive prosys callback us
 
     prosys
     ├── build - folder for build scripts and stuff
-    │   └── @prosys.win32- folder with tag win32 for build prosys scripts
+    │   └── @prosys.win32- folder with tag win32 for prosys build scripts
     │       └── Makefile - make file with prosys target
     └── tools - folder for tools
         └── @prosys.win32 - prosys tool folder with tag win32
