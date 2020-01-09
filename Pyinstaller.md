@@ -1,9 +1,8 @@
-Example to use %%=TAGS%% and %%=MODULES%% macroses. Recursive prosys callback using arguments that were called to generate this template. Version 0.1
+Script for build onefile exe from python script use pyinstaller. Version 0.1
 
-    prosys
+    pyinstaller
     ├── build - folder for build scripts and stuff
-    │   └── @prosys.win32- folder with tag win32 for build prosys scripts
-    │       └── Makefile - make file with prosys target
-    └── tools - folder for tools
-        └── @prosys.win32 - prosys tool folder with tag win32
-            └── prosys.exe - prosys tool
+    │   └── pyinstaller - folder for pyinstaller build scripts
+    │       └── Makefile - make file with pyinstaller target
+    └── src- folder for scource code
+        └── %%=PROJ_NAME%%.py - entry point to python source code 
