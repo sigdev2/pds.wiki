@@ -7,6 +7,9 @@
 **Macroses** - strings to be replaced with specific values. Existing macros:
 
 * %%=PROJ_NAME%% - project name by project root folder name
+* %%=AUTHOR%% - author name pushed in arguments started from @
+* %%=KEYWORDS%% - keywords pushed in arguments started from #
+* %%=DESCRIPTION%% - description pushed in arguments framed from \*\*
 * %%=PROJ_PATH%% - full project folder path
 * %%=CUR_DATE%% - current date in %Y.%m.%d format
 * %%=CUR_YEAR%% - current date in %Y format
@@ -17,6 +20,8 @@
 * %%=LICENSE%% - license parsed from tags 
 * %%=LINK_TO_LICENSE%% - list of current files with license parsed from tags
 * %%=EMAIL%% - email parsed from tags
+* %%=TAGS%% - list of pushed in arguments tags
+* %%=MODULES%% - list of pushed in arguments templates modules
 
 **Version** - used semantic version number, defined by next regular expression:
 
