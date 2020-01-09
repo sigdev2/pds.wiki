@@ -4,7 +4,7 @@
 
 **Tags** - this is the suffix of the folder or file, that is separated by dots. A file or folder starting with @ will be copied only if the tag specified in the arguments of Prosys. The tag name cannot match the name of the template; in case of a match, the template is used.
 
-**Macroses** - strings to be replaced with specific values. Existing macros:
+**Macroses** - strings to be replaced with specific values in files names, folders names and text files contents. Existing macros:
 
 * %%=PROJ_NAME%% - project name by project root folder name
 * %%=AUTHOR%% - author name pushed in arguments started from @
